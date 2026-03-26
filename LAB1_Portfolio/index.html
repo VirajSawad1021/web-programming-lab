@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viraj Sawad | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav-blur"></div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#calendar">Calendar</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <h1>Hi, I'm <span>Viraj Sawad</span></h1>
+    <p>Computer Engineering Student </p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am Computer Engineering (BCT) student passionate about
+      building web applications and learning modern technologies.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML &amp; CSS</li>
+      <li>JavaScript</li>
+      <li>React</li>
+      <li>Python / FastAPI</li>
+      <li>SQL / Databases</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <div class="project-tag">Lab 2</div>
+        <h3>Intro to JS</h3>
+        <p>A deep dive into JavaScript fundamentals: ES6+, objects, arrays, and functional programming concepts.</p>
+        <div class="project-links">
+          <a href="../LAB2_IntroJS/" class="btn-sm">View Source</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-tag">Lab 3</div>
+        <h3>React Auth Forms</h3>
+        <p>Custom input components and state management using React 19 for secure login and registration flows.</p>
+        <div class="project-links">
+          <a href="../LAB3_ReactForms/" class="btn-sm">View Source</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-tag">Lab 4</div>
+        <h3>Todo CRUD</h3>
+        <p>A full-featured Todo application built with React 19 and Tailwind CSS v4, featuring complete CRUD operations.
+        </p>
+        <div class="project-links">
+          <a href="../LAB4_TodoCRUD/" class="btn-sm">View Source</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-tag">Lab 5</div>
+        <h3>FastAPI Auth</h3>
+        <p>Robust backend authentication system implementing JWT, password hashing, and Alembic migrations.</p>
+        <div class="project-links">
+          <a href="../LAB5_FastAPIAuth/" class="btn-sm">View Source</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-tag">Lab 6</div>
+        <h3>FastAPI Todo API</h3>
+        <p>Scalable Todo backend with User-specific data isolation, SQLAlchemy ORM, and full API documentation.</p>
+        <div class="project-links">
+          <a href="../LAB6_FastAPITodo/" class="btn-sm">View Source</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calendar">
+    <h2>Calendar</h2>
+    <div id="calendar-container">
+      <div id="calendar-header">
+        <button id="prev-btn">&lt;</button>
+        <span id="month-year"></span>
+        <button id="next-btn">&gt;</button>
+      </div>
+      <div id="calendar-days">
+        <div>Sun</div>
+        <div>Mon</div>
+        <div>Tue</div>
+        <div>Wed</div>
+        <div>Thu</div>
+        <div>Fri</div>
+        <div>Sat</div>
+      </div>
+      <div id="calendar-grid"></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="virajsawad1021@gmail.com">virajsawad1021@gmaicom</a></p>
+    <p>GitHub: <a href="https://github.com/Virajawad1021" target="_blank">https://github.com/VirajSawad1021</a></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
